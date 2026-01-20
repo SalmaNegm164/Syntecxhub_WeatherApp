@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App UI</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- LEFT -->
+    <div class="left">
+      <div>
+        <h5 id="day">Monday</h5>
+        <small id="date">Mar 24</small><br>
+        <i class="fa-solid fa-location-dot"></i>
+        <span id="city">Cairo</span>
+      </div>
+
+      <div>
+        <h1 id="temp">31°C</h1>
+        <div class="status" id="desc">Sunny</div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+      <div class="search-box mb-3">
+        <input type="text" id="cityInput" class="form-control" placeholder="Search for places..." 
+               onkeypress="if(event.key==='Enter') getWeather()">
+      </div>
+
+      <div id="weatherResult"></div>
+
+      <div class="stats">
+        <div><span>PRECIPITATION</span><span id="rain">0 mm</span></div>
+        <div><span>HUMIDITY</span><span id="humidity">--%</span></div>
+        <div><span>WIND</span><span id="wind">-- km/h</span></div>
+      </div>
+
+      <div class="forecast">
+        <div class="day">
+          Tue<br><i class="fa-solid fa-cloud"></i><br>29°C
+        </div>
+        <div class="day">
+          Wed<br><i class="fa-solid fa-smog"></i><br>21°C
+        </div>
+        <div class="day">
+          Thu<br><i class="fa-solid fa-cloud-rain"></i><br>8°C
+        </div>
+        <div class="day">
+          Fri<br><i class="fa-solid fa-bolt"></i><br>19°C
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
